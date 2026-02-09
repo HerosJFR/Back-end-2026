@@ -1,0 +1,12 @@
+//comentários
+//let cria variáveis
+//promt ele faz uma pergunta e espera ser respondida
+//o sinal de = é usado ara atribuir um valor a algo
+//=== compara se letras são iguais
+
+let aluno = prompt("Qual é o nome do aluno? ");
+if(aluno === "Heros"){
+    console.log("Seu nome é Heros");
+}else{
+    console.log("Você não é o Heros");
+}
